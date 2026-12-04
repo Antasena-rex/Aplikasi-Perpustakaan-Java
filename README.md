@@ -1,0 +1,1 @@
+Aplikasi Perpustakaan Java ini digunakan untuk mengelola perpustakaan sederhana, source code menggunakan bahasa Java. Merupakan bagian dari Tugas 1 mata kuliah Pemrograman Berbasis Objek dari mahasiswa UNSIA jurusan PJJ S1 Informatikan an. Iwan Brian Bijaksono NIM 250401010175.
